@@ -243,7 +243,7 @@
 		"lodash.get": "^4.4.2",
 		"mailparser": "~3.7.5",
 		"marked": "^4.3.0",
-		"mem": "^8.1.1",
+		"mem": "^10.0.0",
 		"meteor-node-stubs": "~1.2.27",
 		"mime-db": "^1.52.0",
 		"mime-type": "^4.0.0",
