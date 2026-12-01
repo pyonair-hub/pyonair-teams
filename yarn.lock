@@ -9691,7 +9691,7 @@ __metadata:
     prettier-plugin-pegjs: "npm:~0.5.4"
     rimraf: "npm:^6.0.1"
     tinybench: "npm:^3.0.7"
-    tldts: "npm:~6.1.86"
+    tldts: "npm:~7.6.2"
     ts-loader: "npm:~9.5.7"
     ts-node: "npm:~10.9.2"
     typescript: "npm:~5.9.3"
@@ -35551,7 +35551,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tldts@npm:^6.1.32, tldts@npm:~6.1.86":
+"tldts-core@npm:^7.6.2":
+  version: 7.6.2
+  resolution: "tldts-core@npm:7.6.2"
+  checksum: 10/ec41e5d12cce89fa4fec2a23fd6e06e2636c2b56fe6909b9bbe4e945ee8f3531923f6a53eadbf1e09d810cae61f76cde2f9b68445272a2b97b2835d6a7ae90a6
+  languageName: node
+  linkType: hard
+
+"tldts@npm:^6.1.32":
   version: 6.1.86
   resolution: "tldts@npm:6.1.86"
   dependencies:
@@ -35559,6 +35566,17 @@ __metadata:
   bin:
     tldts: bin/cli.js
   checksum: 10/f7e66824e44479ccdda55ea556af14ce61c4d27708be403e3f90631defde49f82a580e1ca07187cc7e3b349e257a30c2808a22903f3a0548e136ebb609ccc109
+  languageName: node
+  linkType: hard
+
+"tldts@npm:~7.6.2":
+  version: 7.6.2
+  resolution: "tldts@npm:7.6.2"
+  dependencies:
+    tldts-core: "npm:^7.6.2"
+  bin:
+    tldts: bin/cli.js
+  checksum: 10/611ae03c779943a52278d2846d1e8c81ad74f5f4873677e02597c238711027cc9eab4c033bb01eea41111a260dea54161baea7b9250ab439aba3b5dc787b646a
   languageName: node
   linkType: hard
 
