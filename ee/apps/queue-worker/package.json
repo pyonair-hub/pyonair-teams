@@ -32,7 +32,7 @@
 		"ejson": "^2.2.3",
 		"emoji-toolkit": "^7.0.1",
 		"eventemitter3": "^5.0.4",
-		"mem": "^8.1.1",
+		"mem": "^10.0.0",
 		"moleculer": "^0.14.35",
 		"moment-timezone": "^0.5.48",
 		"mongo-message-queue": "^1.1.0",
