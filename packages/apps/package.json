@@ -26,7 +26,7 @@
 		"@rocket.chat/apps-engine": "workspace:^",
 		"@rocket.chat/core-typings": "workspace:^",
 		"@rocket.chat/model-typings": "workspace:^",
-		"adm-zip": "^0.5.16",
+		"adm-zip": "^0.6.1",
 		"debug": "^4.3.7",
 		"esbuild": "~0.27.3",
 		"jose": "^4.15.9",

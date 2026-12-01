@@ -8834,7 +8834,7 @@ __metadata:
     "@types/semver": "npm:^7.5.8"
     "@types/stack-trace": "npm:0.0.33"
     "@types/uuid": "npm:~10.0.0"
-    adm-zip: "npm:^0.5.16"
+    adm-zip: "npm:^0.6.1"
     debug: "npm:^4.3.7"
     esbuild: "npm:~0.27.3"
     eslint: "npm:~9.39.4"
@@ -9912,7 +9912,7 @@ __metadata:
     "@types/xml-crypto": "npm:~1.4.6"
     "@types/xml-encryption": "npm:~1.2.4"
     "@xmldom/xmldom": "npm:~0.8.13"
-    adm-zip: "npm:0.5.17"
+    adm-zip: "npm:0.6.1"
     ajv: "npm:^8.17.1"
     ajv-formats: "npm:~3.0.1"
     archiver: "npm:^7.0.1"
@@ -16040,10 +16040,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"adm-zip@npm:0.5.9":
-  version: 0.5.9
-  resolution: "adm-zip@npm:0.5.9"
-  checksum: 10/4e7caa6c220079481192b852361eaa1a210351239911c04b37c8828f27cc7e8e4a7e6409066d9ceacee6ffbca9ae3218b6c6ec1d251cb070626ec644c4b017b0
+"adm-zip@npm:0.6.1":
+  version: 0.6.1
+  resolution: "adm-zip@npm:0.6.1"
+  checksum: 10/072af04891b33a68aba6b6979d6eec56cbe8d5bca9a349c2e78f86cc64e872e75faf56341e20541c6ffd7bcfb931187157c24f141b97ad1f18ebd8bfacbcf437
   languageName: node
   linkType: hard
 
