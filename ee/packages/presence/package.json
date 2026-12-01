@@ -25,7 +25,7 @@
 		"@rocket.chat/apps-engine": "workspace:^",
 		"@rocket.chat/rest-typings": "workspace:^",
 		"@types/node": "~22.19.17",
-		"eslint": "~9.39.4",
+		"eslint": "~10.16.0",
 		"jest": "~30.2.0",
 		"typescript": "~5.9.3"
 	},

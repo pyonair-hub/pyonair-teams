@@ -20,7 +20,7 @@
 		"@eslint/js": "~9.39.4",
 		"@types/eslint": "~8.44.9",
 		"@types/prettier": "^2.7.3",
-		"eslint": "~9.39.4",
+		"eslint": "~10.16.0",
 		"eslint-config-prettier": "~10.1.8",
 		"eslint-import-resolver-typescript": "~4.4.4",
 		"eslint-plugin-anti-trojan-source": "~1.1.2",

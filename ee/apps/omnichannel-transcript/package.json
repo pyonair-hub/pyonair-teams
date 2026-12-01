@@ -55,7 +55,7 @@
 		"@types/polka": "^0.5.8",
 		"@types/prometheus-gc-stats": "^0.6.4",
 		"@types/react": "~18.3.28",
-		"eslint": "~9.39.4",
+		"eslint": "~10.16.0",
 		"react": "~18.3.1",
 		"ts-node": "^10.9.2",
 		"typescript": "~5.9.3"
